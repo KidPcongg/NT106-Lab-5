@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "N6WzfD+egCc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ADMIN\\Desktop\\Đồ án Cờ tư lệnh Nhóm 8. 22520849 - 25521854 - 25520217 - 25520353\\lab-5\\bai 4\\Bai4.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ADMIN\\.nuget\\packages\\mailkit\\5.1.1\\mailkit.5.1.1.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\mimekit.core\\5.1.1\\mimekit.core.5.1.1.nupkg.sha512",
+    "C:\\Users\\ADMIN\\.nuget\\packages\\system.formats.asn1\\10.0.0\\system.formats.asn1.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
