@@ -1,0 +1,6 @@
+.log/
+.vs/
+bin/
+obj/
+*.user
+email_config.json
